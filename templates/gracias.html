@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container py-5 text-center">
+    <div class="card border-0 shadow-lg rounded-4 p-5 d-inline-block w-100" style="max-width: 600px;">
+        <i class="bi bi-patch-check-fill text-success display-1"></i>
+        <h1 class="mt-4 fw-bold">¡Inscripción Exitosa!</h1>
+        <p class="lead mt-3">Gracias <strong>{{ nombre }}</strong>, te hemos registrado para el evento:</p>
+        <div class="alert alert-info rounded-pill fw-bold">{{ evento }}</div>
+        <a href="/" class="btn btn-outline-primary rounded-pill px-5 mt-3">Volver al inicio</a>
+    </div>
+</div>
+{% endblock %}
